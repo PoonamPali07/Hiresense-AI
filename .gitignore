@@ -1,6 +1,23 @@
-
-venv/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Virtual environment
+venv/
 .env
-uploads/
+
+# Database
+*.db
+*.sqlite3
+
+# Uploaded resumes
+uploads/*
+!uploads/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
